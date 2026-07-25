@@ -1,3 +1,4 @@
 from django.contrib import admin
+from apps.main.models import Site_settings
 
-# Register your models here.
+admin.site.register(Site_settings)

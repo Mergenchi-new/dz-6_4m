@@ -4,8 +4,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>MATIZ — Кинотеатр онлайн</title>
-  <meta name="description" content="MATIZ — яркий онлайн-кинотеатр. Тысячи фильмов и сериалов в HD." />
+  <title>{{ site_settings.name_site }} — Кинотеатр онлайн</title>
+  <meta name="description" content="{{ site_settings.name_site }} — яркий онлайн-кинотеатр. Тысячи фильмов и сериалов в HD." />
   <meta name="theme-color" content="#0e1420" />
 
   <!-- Шрифты Google Fonts -->
@@ -22,7 +22,7 @@
 
   <!-- Прелоадер -->
   <div class="preloader" id="preloader">
-    <div class="preloader__logo">MATIZ</div>
+    <div class="preloader__logo">{{ site_settings.name_site }}</div>
     <div class="preloader__bar"><span></span></div>
   </div>
 
@@ -32,7 +32,7 @@
   <!-- ХЕДЕР / НАВИГАЦИЯ -->
   <header class="header" id="header">
     <div class="container header__inner">
-      <a href="#home" class="logo"><i class="fas fa-clapperboard"></i> MATIZ</a>
+      <a href="#home" class="logo"><i class="fas fa-clapperboard"></i> {{ site_settings.name_site }}</a>
 
       <nav class="nav" id="nav">
         <a href="#home" class="nav__link active">Главная</a>
@@ -70,8 +70,8 @@
 
     <div class="container hero__content">
       <span class="hero__badge"><i class="fas fa-clapperboard"></i> Онлайн-кинотеатр</span>
-      <h1 class="hero__title">MATIZ — кино&nbsp;без границ</h1>
-      <p class="hero__desc">Тысячи фильмов и сериалов в качестве 4K Ultra HD. Смотрите на любом устройстве, без рекламы и в любое время.</p>
+      <h1 class="hero__title">{{ site_settings.text_site }}</h1>
+      <p class="hero__desc">{{ site_settings.text_2_site }}</p>
 
       <ul class="hero__features">
         <li><i class="fas fa-clapperboard"></i> 12 500+ фильмов и сериалов</li>
@@ -197,8 +197,8 @@
   <footer class="footer">
     <div class="container footer__inner">
       <div class="footer__brand">
-        <a href="#home" class="logo"><i class="fas fa-clapperboard"></i> MATIZ</a>
-        <p>Твой личный кинотеатр. Смотри где угодно и когда угодно.</p>
+        <a href="#home" class="logo"><i class="fas fa-clapperboard"></i> {{ site_settings.name_site }}</a>
+        <p>{{ site_settings.text_3_site }}</p>
         <div class="socials">
           <a href="#"><i class="fab fa-telegram"></i></a>
           <a href="#"><i class="fab fa-instagram"></i></a>
@@ -210,7 +210,7 @@
       <div class="footer__col"><h4>Компания</h4><a href="#">О нас</a><a href="#">Вакансии</a><a href="#">Пресса</a><a href="#">Контакты</a></div>
       <div class="footer__col"><h4>Поддержка</h4><a href="#">Помощь</a><a href="#">Условия</a><a href="#">Конфиденциальность</a></div>
     </div>
-    <div class="footer__bottom">© 2026 MATIZ. Все права защищены. Сделано с <i class="fas fa-heart"></i></div>
+    <div class="footer__bottom">© 2026 {{ site_settings.name_site }}. Все права защищены. Сделано с <i class="fas fa-heart"></i></div>
   </footer>
 
   <!-- МОДАЛЬНОЕ ОКНО ФИЛЬМА -->
